@@ -1,0 +1,4 @@
+# Replace yourdomain.com with your actual domain
+yourdomain.com {
+    reverse_proxy app:8000
+}
