@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.whatsapp.com)",
+      "WebFetch(domain:www.meta.com)",
+      "WebFetch(domain:developers.facebook.com)"
+    ]
+  }
+}

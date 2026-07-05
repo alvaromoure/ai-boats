@@ -1,0 +1,2 @@
+- [Project Context](project_ai-boats-context.md) — Boat rental Ibiza: 10-25 boats, WhatsApp-first, 6 problems (P1-P6), low budget
+- [Developer Profile](user_developer-profile.md) — Spanish-speaking dev building for friend's business, prefers practical low-cost solutions
